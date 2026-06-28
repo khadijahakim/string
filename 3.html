@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1>Case Conversion Methods</h1>
+
+    <script>
+
+
+        // 11. Convert 'PYTHON' to lowercase.
+
+
+    //     let text = "PYTHON";
+
+    //    console.log(text.toLowerCase());
+
+
+
+    //    12. Convert 'machine learning' to uppercase.
+
+
+    //    let text = "machine learning";
+
+    //     console.log(text.toUpperCase());
+
+
+
+
+        // 13. Convert 'hello world' to title case.
+
+
+        // let text = "hello world";
+
+        // let title = text
+        //  .split(" ")
+        //  .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+        //  .join(" ");
+
+        //  console.log(title);
+
+
+
+
+
+        //  14. Apply swapCase() on 'PyThOn'.
+
+
+        // let text = "PyThOn";
+
+        // let result = "";
+
+        // for (let ch of text) {
+        // if (ch === ch.toUpperCase()) {
+        // result += ch.toLowerCase();
+        // } else {
+        // result += ch.toUpperCase();
+        // }
+        //     }
+
+        // console.log(result);
+
+
+
+
+        // 15. Convert 'pYtHoN PrOgRaMmInG' to proper title case.
+
+
+        let text = "pYtHoN PrOgRaMmInG";
+
+        let title = text
+        .toLowerCase()
+        .split(" ")
+        .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+        .join(" ");
+
+        console.log(title);
+
+
+    </script>
+
+
+</body>
+</html>
